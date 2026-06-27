@@ -1,0 +1,18 @@
+# Secret files - NEVER upload these
+google-services.json
+local.properties
+*.jks
+*.keystore
+
+# Build files - not needed
+/build
+/app/build
+.gradle
+*.iml
+.idea/
+captures/
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.hprof
